@@ -1,6 +1,7 @@
 # Lab Assignment 1
 
 ## Question 8
+![Question_8](
 
 I. Introduction
 II. Objectives

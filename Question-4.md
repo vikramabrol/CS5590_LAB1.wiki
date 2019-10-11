@@ -37,7 +37,7 @@ NA
 
 #### VI. Parameters
 The URL for Calendar events and then the derived html url from network tab in inspect element.
-[Source Code for Airline Reservation](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Source%20code/Question_4.py)
+[Source Code for Web Scraping](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Source%20code/Question_4.py)
 
 #### VII. Evaluation & Discussion
 The webpage has a lot of javascript in it and it took us a while to figure out the right URL. We were on quite a tangent trying to figure out chromium web drivers that would help us scrape javascript pages. In the end, researching inspect html page helped get the right URL and we passed the date field as a parameter in the URL that helps get information for that particular day's view. Also, re.compile was a big help in trying to ignore escape characters in the html tags, without the re.compile the code wouldn't find the tags.

@@ -23,13 +23,14 @@ We had to obtain the URL for calendar of events URL from inspect element/ networ
 #### IV. Workflow
 Right URL is obtained from the inspect html page, html is part of body. We used regex subscript to obtain the right html
 ![Question_4](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_4/html_wo_subscript.PNG)
-
-Another class with ticket and seat details is defined, here we ask for user input on number of seats on the plane. The default constructor takes inputs ticket_class and ticket_type. Ticket type tells us whether a passenger is an employee or not, ticket_class tells us what class is a passenger trying to book the ticket for, for example Business Class. An employee gets discounted tickets, ticket prices are calculated using method calculate_price and seats are assigned using method assign_seat.
-![Question_3b](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_3/Question_3b%20execution.PNG)
-![Question_3c](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_3/Question_3c%20execution.PNG)
-
-Finally, the parent class passenger is built that takes airline and ticket classes as children using multiple inheritance. We declare the child classes construct and also pass passenger details to the passenger class such as last_name, first_name. A dictionary is built with all the passenger details such as name, assigned_seat, ticket_price and this information is printed when the passenger class is called and also number of remaining seats on the plane is printed.
-![Question_3d](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_3/Question_3d%20execution.PNG)
+```
+# Since html was tagged inside of body of the scraped page, I did a subscript to end up with the right html
+body_start = html.text.find('<!DOCTYPE html PUBLIC')
+body_end = html.text.find('</html>') + 7
+body_part = html.text[body_start:body_end]
+body = BeautifulSoup(body_part, "lxml")
+```
+After this, the find function from beautifulsoup is used to find table class, table rows are scanned from 'tr' tag and data is found in 'td' tag. Some of the information is stored in 'th' tags. Row data and table header data are combined using pandas dataframe logic, data is given column headers based on observation of data. The relevant columns are picked and end result is stored in an excel file.
 
 #### V. Datasets (if applicable)
 NA

@@ -8,7 +8,10 @@
 ![Heatmap1](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5hm_1.PNG)
 ![Heatmap2](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5hm_2.PNG)
 
-I. Introduction
+#### I. Introduction
+
+This question is to apply different types of classification on a data set we found, which is UFC fighting championship dataset. This data set is
+
 II. Objectives
 III. Approaches/Methods
 IV. WorkflowV. Datasets (if applicable)

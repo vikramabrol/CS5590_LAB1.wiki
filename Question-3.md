@@ -41,12 +41,3 @@ An airline reservation system is designed and tested by passing passenger detail
 
 Here's the screenshot of the execution.
 ![Question_3e](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_3/Question_3e%20execution.PNG)
-
-I. Introduction
-II. Objectives
-III. Approaches/Methods
-IV. Workflow
-V. Datasets (if applicable)
-VI. Parameters
-VII. Evaluation & Discussion
-VIII. Conclusion

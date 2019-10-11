@@ -4,11 +4,11 @@
 
 #### I. Introduction
 
-In this program, we apply the concepts of unsupervised learning on a dataset. K-Means clustering is used on the dataset to cluster data into similar groups. We chose the [AirBnB dataset from Kaggle](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data) for this purpose. Silhoutte score is calculated after applying K-Means, PCA scaling is done on the data and then silhoutte score is compared to the pre-PCA score.
+In this program, we apply the concepts of unsupervised learning on a dataset. K-Means clustering is used on the dataset to cluster data into similar groups. We chose the [AirBnB dataset from Kaggle](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data) for this purpose. Silhoutte score is calculated after applying K-Means, PCA scaling is done on the data and then silhoutte score is compared to the pre-PCA score. Here we try to cluster similarly priced AirBnB rentals together based on different parameters such as number of reviews, availability and location.
 
 #### II. Objectives
 
-The goal of this program is to design an airline ticket reservation system. Python concepts such as class inheritance and overloading are used to achieve this. Passenger details, airline and ticket class details are expected as input and depending on ticket class and type seats and ticket prices are calculated and assigned.
+This program aims to collect a dataset, perform data analysis on it, cleans up nulls and then find correlated features, extracts those features and divides it into a number of clusters. The number of clusters is obtained by running the elbow method. Price data is analyzed using scatter plots and heat maps. Data scaling is done to normalize the data and then PCA analysis is performed on the scaled data. Silhoutte score is calculated both pre and post PCA analysis.
 
 #### III. Approaches/Methods
 
@@ -42,8 +42,9 @@ Here's the screenshot of the execution.
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6a%20execution.PNG)
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6b%20execution.PNG)
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6c%20execution.PNG)
+![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6d%20execution.PNG)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price.png)
-![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price_Number_of_reviews.png)
+![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price_minimum_nights.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price_reviews.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_availability.png)
 ![Elbow](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/elbow_curve.png)

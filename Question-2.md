@@ -23,6 +23,7 @@ NA
 
 #### VI. Parameters
 List of tuples
+
 ```input_list = [('John', ('Physics', 80)),
               ('Daniel', ('Science', 90)),
               ('John', ('Science', 95)),

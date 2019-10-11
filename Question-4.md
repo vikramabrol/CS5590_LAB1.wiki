@@ -4,7 +4,7 @@
 
 #### I. Introduction
 
-[UMKC Calendar of Events](https://www.umkc.edu/calendar/) is used for web scraping. The table of events is to be obtained for current month and documented into a spreadsheet that will be stored in the same format.
+[UMKC Calendar of Events](https://www.umkc.edu/calendar/) is used for web scraping. The table of events is to be obtained for current month and documented into a spreadsheet that will be stored in the same format. Please note that the results shown are for date of 10/10/2019.
 
 #### II. Objectives
 
@@ -43,7 +43,7 @@ The URL for Calendar events and then the derived html url from network tab in in
 The webpage has a lot of javascript in it and it took us a while to figure out the right URL. We were on quite a tangent trying to figure out chromium web drivers that would help us scrape javascript pages. In the end, researching inspect html page helped get the right URL and we passed the date field as a parameter in the URL that helps get information for that particular day's view. Also, re.compile was a big help in trying to ignore escape characters in the html tags, without the re.compile the code wouldn't find the tags.
 
 #### VIII. Conclusion
-UMKC calendar event webpage is scraped and that day's view is stored in a spreadsheet.
+UMKC calendar event webpage is scraped and that day's view is stored in a spreadsheet. Please note that the results shown are for date of 10/10/2019.
 
 Here's the screenshot of the execution.
 ![4](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_4/Question_4b%20execution.PNG)

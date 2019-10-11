@@ -72,8 +72,11 @@ plt.show()
 
 #### VII. Evaluation & Discussion
 The output has show the 
+
 R-square:0.97667156232052180
+
 RMSE: 84.19786212792114
+
 Coefficient:[ 0.00303024 -0.00076379  0.07859248  0.71687111 -0.05945111  0.2122003 ]
 
 ![Question_8](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/Slide1.PNG)
@@ -81,3 +84,4 @@ Coefficient:[ 0.00303024 -0.00076379  0.07859248  0.71687111 -0.05945111  0.2122
 ![reg model](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/question_8_reg.model.png)
 
 VIII. Conclusion
+This model is strong fit model with the variables. Both R-square and RMSE is show a good fit of the model 

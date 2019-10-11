@@ -24,7 +24,9 @@ NA
 #### VI. Parameters
 List of tuples
 
-```input_list = [('John', ('Physics', 80)),
+```
+# input list from Question 
+input_list = [('John', ('Physics', 80)),
               ('Daniel', ('Science', 90)),
               ('John', ('Science', 95)),
               ('Mark', ('Maths', 100)),

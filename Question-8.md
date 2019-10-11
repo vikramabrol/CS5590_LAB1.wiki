@@ -12,8 +12,7 @@ This question is to analyze a multiple regression model. It is using multiple co
 
 #### II. Objectives
 
-Is to find out multiple regression model for the airfares. It use to predict the air fares by looking into different variables. This model will showed the 
-
+Is to find out multiple regression model for the airfares. It use to predict the air fares by looking into different variables. This model will showed the airfares predicted by few variables, included the low-cost airline price, high end airline price, distance, average passenger per week, market share from major airline and market share from low-cost airline. The R-square and RMSE will be reported, and the coefficient will be reported as well.
 
 #### III. Approaches/Methods
 
@@ -84,4 +83,4 @@ Coefficient:[ 0.00303024 -0.00076379  0.07859248  0.71687111 -0.05945111  0.2122
 ![reg model](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/question_8_reg.model.png)
 
 VIII. Conclusion
-This model is strong fit model with the variables. Both R-square and RMSE is show a good fit of the model 
+This model is strong fit model with the variables. R-square show a high value, which explain this is a great model fit. On the other hand, RMSE show a high value, which explain it might not be a great fit for the model. Hence, this study should be further research to find out the variable would potentially get a better significant level. 

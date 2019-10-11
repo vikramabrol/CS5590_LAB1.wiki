@@ -4,7 +4,7 @@
 
 #### I. Introduction
 
-In this program, we apply the concepts of unsupervised learning on a dataset. K-Means clustering is used on the dataset to cluster data into similar groups. We chose the [AirBnB dataset from Kaggle](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data) for this purpose. Silhoutte score is calculated after applying K-Means, PCA scaling is done on the data and then silhoutte score is compared to the pre-PCA score. Here we try to cluster similarly priced AirBnB rentals together based on different parameters such as number of reviews, availability and location.
+In this program, we apply the concepts of unsupervised learning on a dataset. K-Means clustering is used on the dataset to cluster data into similar groups. We chose the [AirBnB dataset from Kaggle](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data) for this purpose. We look at the prices of AirBnB rentals in different neighborhoods of NewYork by different criteria such as reviews, minimum nights stay, availability etc. Silhouette score is calculated after applying K-Means, PCA scaling is done on the data and then silhouette score is compared to the pre-PCA score. Here we try to cluster similarly priced AirBnB rentals together based on different parameters such as number of reviews, availability and location.
 
 #### II. Objectives
 

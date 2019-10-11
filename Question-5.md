@@ -5,6 +5,8 @@
 ![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5b%20execution.PNG)
 ![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5c%20execution.PNG)
 ![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5d%20execution.PNG)
+![Heatmap1](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5hm_1.PNG)
+![Heatmap2](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5hm_2.PNG)
 
 I. Introduction
 II. Objectives

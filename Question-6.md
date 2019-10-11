@@ -8,11 +8,10 @@ In this program, we apply the concepts of unsupervised learning on a dataset. K-
 
 #### II. Objectives
 
-This program aims to collect a dataset, perform data analysis on it, cleans up nulls and then find correlated features, extracts those features and divides it into a number of clusters. The number of clusters is obtained by running the elbow method. Price data is analyzed using scatter plots and heat maps. Data scaling is done to normalize the data and then PCA analysis is performed on the scaled data. Silhoutte score is calculated both pre and post PCA analysis.
+This program aims to collect a dataset, perform data analysis on it, cleans up nulls and then find correlated features, extracts those features and divides it into a number of clusters. The number of clusters is obtained by running the elbow method. Price data is analyzed using scatter plots and heat maps. Dimensionality is reduced by getting rid of uncorrelated columns and also dropping nulls. Feature scaling is done to normalize the data and then PCA analysis is performed on the scaled data. Silhoutte score is calculated both pre and post PCA analysis.
 
 #### III. Approaches/Methods
 
-User provides the airline details such as origin, destination and date of travel in airline class. Number of seats are input, Ticket class and ticket type are provided as input to ticket class and as a result, seat numbers and ticket prices are calculated. We divided the seats into rows and columns with each row having 5 (A, B, C, D, E) seats and number of seats/ 5 columns. We create a cartesian array of these to find all possible combinations of seats and assign it to the passenger depending on ticket class. For example, first 3 rows are business class and next 3 rows are first class, everything else is Economy. We also added a feature ticket type that checks if the passenger is an employee with the airline. If they are an employee, they get discounted ticket prices for all ticket classes. A seat is deducted from the total number of seats after each reservation until the plane runs out of seats.
 
 #### IV. Workflow
 An airline flight class is built with parameters as airline_number, origin, destination and date of travel. 

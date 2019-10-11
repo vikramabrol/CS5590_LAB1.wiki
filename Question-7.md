@@ -2,13 +2,31 @@
 
 ## Question 7
 
+#### I. Introduction
+
+This program will apply the natural language toolkit and natural language processing libraries in python for text analysis. We'll read the data from an input file, tokenize the text into words and apply lemmatization on top. Further analysis using trigrams and trigram frequency is performed.
+
+#### II. Objectives
+
+The goal of this program is to perform some text analysis on an input file. NLTK and NLP libraries are used to find some pattern in the input text file. Trigram analysis is done, 10 most common trigrams are found after punctuation and white space have been removed. After that, sentences with those most common trigrams are found and joined into a string and printed.
+
+#### III. Approaches/Methods
+
+We use word tokenization and sentence tokenization to perform this task. NLTK utility ngrams is used to find trigrams. First lemmatization is performed on the input file, punctuations are removed along with linefeeds and white spaces from the lemmatized results. 
+
+#### IV. Workflow
+
+
+#### V. Datasets (if applicable)
+NA
+
+#### VI. Parameters
+
+
+#### VII. Evaluation & Discussion
+
+#### VIII. Conclusion
+
 ![7a](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_7/Question_7a%20execution.PNG)
 ![7b](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_7/Question_7b%20execution.PNG)
 ![7c](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_7/Question_7c%20execution.PNG)
-I. Introduction
-II. Objectives
-III. Approaches/Methods
-IV. WorkflowV. Datasets (if applicable)
-VI. Parameters
-VII. Evaluation & Discussion
-VIII. Conclusion

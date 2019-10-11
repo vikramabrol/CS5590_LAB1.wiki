@@ -13,7 +13,7 @@ The goal of this program is to use Beautiful soup python library to web scrape t
 #### III. Approaches/Methods
 When we started working on this program initially, all we got back was javascript and none of the calendar events showed up as a result of web scraping. Here's a sample of that output.
 ![Question_4](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_4/Question_4_js.PNG)
-We had to obtain the URL for calendar of events URL from inspect element/ network tab. This gave us the right url to look up calendar events. 
+We had to obtain the URL for calendar of events URL from inspect element/ network tab. This gave us the right url to look up calendar events. Since there's a date in the URL that gives you event as off that day, we added that as a parameter in the URL that gives today's date in the format YYYYMMDD.
 ```
 #URL
 "https://www.trumba.com/s.aspx?calendar=UMKC&widget=main&date=" + time.strftime('%Y%m%d') + "&index=0&srpc.cbid=trumba.spud.4&srpc.get=true"
@@ -30,20 +30,20 @@ body_end = html.text.find('</html>') + 7
 body_part = html.text[body_start:body_end]
 body = BeautifulSoup(body_part, "lxml")
 ```
-After this, the find function from beautifulsoup is used to find table class, table rows are scanned from 'tr' tag and data is found in 'td' tag. Some of the information is stored in 'th' tags. Row data and table header data are combined using pandas dataframe logic, data is given column headers based on observation of data. The relevant columns are picked and end result is stored in an excel file.
-
+After this, the find function from beautifulsoup is used to find table class, table rows are scanned from 'tr' tag and data is found in 'td' tag. Some of the information is stored in 'th' tags. Row data and table header data are combined using pandas dataframe logic, data is given column headers based on observation of data. The relevant columns are picked and end result is stored in an excel file. Here's a sample output
+![Question_4](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_4/Question_4_output.PNG)
 #### V. Datasets (if applicable)
 NA
 
 #### VI. Parameters
-Number of seats are input on the plane.
-[Source Code for Airline Reservation](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Source%20code/Question_3.py)
+The URL for Calendar events and then the derived html url from network tab in inspect element.
+[Source Code for Airline Reservation](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Source%20code/Question_4.py)
 
 #### VII. Evaluation & Discussion
-This is still a work in progress in our opinion, we could add features such as airline name, also add a constraint to check on dates of travel so that number of seats gets reset depending on the date. Other features such as airline miles club member could be added. This is a rudimentary attempt at coming up with an airline reservation system. The program works well to assign a reservation as long as user enters same date and airline numbers as we are not checking to see if they entered the right information.
+The webpage has a lot of javascript in it and it took us a while to figure out the right URL. We were on quite a tangent trying to figure out chromium web drivers that would help us scrape javascript pages. In the end, researching inspect html page helped get the right URL and we passed the date field as a parameter in the URL that helps get information for that particular day's view. Also, re.compile was a big help in trying to ignore escape characters in the html tags, without the re.compile the code wouldn't find the tags.
 
 #### VIII. Conclusion
-An airline reservation system is designed and tested by passing passenger details and booking a ticket.
+UMKC calendar event webpage is scraped and that day's view is stored in a spreadsheet.
 
 Here's the screenshot of the execution.
 ![4](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_4/Question_4a%20execution.PNG)

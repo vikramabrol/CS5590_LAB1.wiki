@@ -21,5 +21,5 @@ VI. Parameters
 VII. Evaluation & Discussion
 VIII. Conclusion
 
-![Question_1](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_1%20execution.PNG)
+![Question_1](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_1/Question_1%20execution.PNG)
 

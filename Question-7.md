@@ -8,7 +8,7 @@ This program will apply the natural language toolkit and natural language proces
 
 #### II. Objectives
 
-The goal of this program is to perform some text analysis on an input file. NLTK and NLP libraries are used to find most repeated patterns in the input text file. Trigram analysis is done, 10 most common trigrams are found after punctuation and white space have been removed. After that, sentences with those most common trigrams are found and joined into a string and printed.
+The goal of this program is to perform some text analysis on an input file. NLTK and NLP libraries are used to find most repeated patterns in the input text file. Word and sentence tokenization is performed, trigram analysis is done, 10 most common trigrams are found after punctuation and white space have been removed. After that, sentences with those most common trigrams are found and joined into a string and printed.
 
 #### III. Approaches/Methods
 

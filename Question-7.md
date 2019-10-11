@@ -12,10 +12,11 @@ The goal of this program is to perform some text analysis on an input file. NLTK
 
 #### III. Approaches/Methods
 
-We use word tokenization and sentence tokenization to perform this task. NLTK utility ngrams is used to find trigrams. First lemmatization is performed on the input file, punctuation are removed along with linefeeds and white spaces from the lemmatized results. Trigrams are formed without the punctuation, 10 most common are found. These 10 trigrams are compared against the sentences from the text file and the lines containing the 10 most common trigrams are found and concatenated to form one big string.
+We use the NLTK and NLP libraries to perform this task. Word and sentence tokenization are used to separate out the words and sentences. Ngrams of 3 are formed on words, most common trigrams are found and compared against the sentences. The sentences with 10 most common trigrams are concatenated into one big output.
 
 #### IV. Workflow
 
+We use word tokenization and sentence tokenization to perform this task. NLTK utility ngrams is used to find trigrams. First lemmatization is performed on the input file, punctuation are removed along with linefeeds and white spaces from the lemmatized results. Trigrams are formed on the word tokens without the punctuation, 10 most common are found. These 10 trigrams are compared against the sentences from the text file and the lines containing the 10 most common trigrams are found and concatenated to form one big string.
 
 #### V. Datasets (if applicable)
 NA

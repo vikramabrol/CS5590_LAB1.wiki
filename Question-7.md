@@ -12,7 +12,7 @@ The goal of this program is to perform some text analysis on an input file. NLTK
 
 #### III. Approaches/Methods
 
-We use the NLTK and NLP libraries to perform this task. Word and sentence tokenization are used to separate out the words and sentences. Ngrams of 3 are formed on words, most common trigrams are found and compared against the sentences. The sentences with 10 most common trigrams are concatenated into one big output.
+We use the NLTK and NLP libraries to perform this task. Word and sentence tokenization are used to separate out the words and sentences. Ngrams of 3 are formed on words. Counter from collections library is used to find the count of individual trigrams. Most common trigrams are found and compared against the sentences.The sentences with 10 most common trigrams are concatenated into one big output.
 
 #### IV. Workflow
 
@@ -22,9 +22,10 @@ We use word tokenization and sentence tokenization to perform this task. NLTK ut
 NA
 
 #### VI. Parameters
-
+input text file.
 
 #### VII. Evaluation & Discussion
+This is a simple text analysis where we use inbuilt python libraries to evaluate words and sentence frequency. We use NLTK utility ngrams to figure out the trigrams and then use simple list analysis to find out which sentences have the most common trigrams.
 
 #### VIII. Conclusion
 

@@ -46,7 +46,6 @@ The webpage has a lot of javascript in it and it took us a while to figure out t
 UMKC calendar event webpage is scraped and that day's view is stored in a spreadsheet.
 
 Here's the screenshot of the execution.
-![4](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_4/Question_4a%20execution.PNG)
 ![4](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_4/Question_4b%20execution.PNG)
 ![4](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_4/Question_4c%20execution.PNG)
 ![4](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_4/Question_4d%20execution.PNG)

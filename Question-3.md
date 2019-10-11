@@ -13,46 +13,25 @@ The goal of this program is to design an airline ticket reservation system. Pyth
 
 #### III. Approaches/Methods
 
-User provides the airline details such as origin, destination and date of travel in airline class. Number of seats are input, Ticket class and ticket type are provided as input to ticket class and as a result, seat numbers and ticket prices are calculated. We divided the seats into rows and columns with each row having 5 (A, B, C, D, E) seats and number of seats/ 5 columns. We create a cartesian of these to find all possible combinations of seats and assign it to the passenger depending on ticket class. For example, first 3 rows are business class and next 3 rows are first class, everything else is Economy. A seat is deducted from the total number of seats after each reservation until the plane runs out of seats.
+User provides the airline details such as origin, destination and date of travel in airline class. Number of seats are input, Ticket class and ticket type are provided as input to ticket class and as a result, seat numbers and ticket prices are calculated. We divided the seats into rows and columns with each row having 5 (A, B, C, D, E) seats and number of seats/ 5 columns. We create a cartesian array of these to find all possible combinations of seats and assign it to the passenger depending on ticket class. For example, first 3 rows are business class and next 3 rows are first class, everything else is Economy. We also added a feature ticket type that checks if the passenger is an employee with the airline. If they are an employee, they get discounted ticket prices for all ticket classes. A seat is deducted from the total number of seats after each reservation until the plane runs out of seats.
 
 #### IV. Workflow
-Sort the input list, using sorted. Initiate an output empty dictionary, compare keys and values in this dictionary to the indexed parts of input list; 0 index being the name of the student and 1 index being the course names and grades. Append the unique items to the keys and values of the dictionary.
+An airline class is built with parameters as airline_number, origin, destination and date of travel. 
+Another class with ticket and seat details is defined, here we ask for user input on number of seats on the plane. The default constructor takes inputs ticket_class and ticket_type. Ticket type tells us whether a passenger is an employee or not, ticket_class tells us what class is a passenger trying to book the ticket for, for example Business Class. An employee gets discounted tickets, ticket prices are calculated using method calculate_price and seats are assigned using method assign_seat.
+Finally, the parent class passenger is built that takes airline and ticket classes as children using multiple inheritance. We declare the child classes construct and also pass passenger details to the passenger class such as last_name, first_name. A dictionary is built with all the passenger details such as name, assigned_seat, ticket_price and this information is printed when the passenger class is called and also number of remaining seats on the plane is printed.
 
 #### V. Datasets (if applicable)
 NA
 
 #### VI. Parameters
-List of tuples
-
-```
-# input list from Question 
-input_list = [('John', ('Physics', 80)),
-              ('Daniel', ('Science', 90)),
-              ('John', ('Science', 95)),
-              ('Mark', ('Maths', 100)),
-              ('Daniel', ('History', 75)),
-              ('Mark', ('Social', 95))]
-
-# Sort the list items
-new_list = sorted(input_list)
-print(new_list)
-
-# initiate empty dictionary that we'll add end results to
-unique_list = {}
-
-for i in new_list:
-    if i[0] in unique_list:
-        unique_list[i[0]].append(i[1])
-    else:
-        unique_list[i[0]] = [i[1]]
-print(unique_list)
-```
+Number of seats are input on the plane.
+[Source Code for Airline Reservation](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Source%20code/Question_3.py)
 
 #### VII. Evaluation & Discussion
-The sorting of the list initially helps in sorting the names and student courses, grades. After that, it's just about appending the already sorted data to keys and values of the output dictionary.
+This is still a work in progress in our opinion, we could add features such as airline name, also add a constraint to check on dates of travel so that number of seats gets reset depending on the date. Other features such as airline miles club member could be added. This is a rudimentary attempt at coming up with an airline reservation system.
 
 #### VIII. Conclusion
-A sorted dictionary providing combined courses and grades for each student are returned.
+An airline reservation system is designed and tested by passing passenger details and booking a ticket.
 
 Here's the screenshot of the execution.
 

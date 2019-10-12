@@ -2,12 +2,6 @@
 
 ## Question 5
 Reference Link: [Dataset URL](https://www.kaggle.com/rajeevw/ufcdata)
-![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5a%20execution.PNG)
-![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5b%20execution.PNG)
-![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5c%20execution.PNG)
-![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5d%20execution.PNG)
-![Heatmap1](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5hm_1.PNG)
-![Heatmap2](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5hm_2.PNG)
 
 #### I. Introduction
 
@@ -25,6 +19,9 @@ In this question, we first clean the dataset because this is a huge data set wit
 
 For this project, we pick our data set, which is UFC data, then we clean the data by only choosing relevant data, the dependent variable in this project is R player winning number. With this, we find the correlation of feature and pick the top 9 variables, and then we pick one categorical variable and transform into numerical. Then we check the null and fill the null with mode number. We then look heatmap to see the features we selected. The then we split test and train data in dataset. Once we done, then we apply the train data to train the model for 3 different methods, which are SVM, naïve bayes and K-nn classification methods. And apply the model on test data individually. 
 
+![Heatmap1](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5hm_1.PNG)
+![Heatmap2](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5hm_2.PNG)
+
 #### V. Datasets (if applicable)
 
 The data set is pick from Kaggle website (the link is show above), this dataset has 5144 data points and it has 145 variables. However, in this study has only pick 9 variables include dependent variable. The dependent variable is winning number, and the other variables are independent variables, which included total round of fight, longest win streak, win number by unanimous judge decision, win by knock out, win by submission, total title bouts, the stance of the player, and number of lost in fight. The variable is chosen based the correlation value compare with dependent variable. 
@@ -40,3 +37,8 @@ In the accuracy number, naïve bayes has reported with 65.14, SVM has reported w
 #### VIII. Conclusion
 
 This question has give us a opportunity to predict a model of the chance of winning on R player by using classification modeling. The finding has showed that support vector machine can provide the best accuracy of the model. The potential reason for SVM show a better accuracy because there are many features in this model.
+
+![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5a%20execution.PNG)
+![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5b%20execution.PNG)
+![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5c%20execution.PNG)
+![5](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_5/Question_5d%20execution.PNG)

@@ -44,5 +44,5 @@ Here's the screenshot of the execution.
 
 #### IX. References
 Class Notes
-For Cartesian Product
-https://stackoverflow.com/questions/11144513/cartesian-product-of-x-and-y-array-points-into-single-array-of-2d-points
+
+[For Cartesian Product help](https://stackoverflow.com/questions/11144513/cartesian-product-of-x-and-y-array-points-into-single-array-of-2d-points)

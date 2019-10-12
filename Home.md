@@ -1,6 +1,7 @@
 
 ***
-Welcome to the CS5590_LAB1 wiki!
+## Welcome to the CS5590_LAB1 wiki!
+
 Please note that the videos were recorded using the screen capture software [filmora](https://filmora.wondershare.com/screen-recorder/best-open-source-screen-recorders.html)
 
 [Question_1](https://github.com/vikramabrol/CS5590_LAB1/wiki/Question-1)

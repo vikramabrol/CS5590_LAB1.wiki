@@ -12,7 +12,7 @@ The goal of this program is to find the longest sub-string from a given string i
 
 #### III. Approaches/Methods
 
-In this program, input string is converted to a list. An output list is initiated, we run a for loop through the input list and we check for common elements in the initiated output list. If there's no match, the element is appended to the output list. We join the output list into a string using the ''.join() method.
+In this program, input string is converted to a list. An output list is initiated, we run a for loop through the input list and we check for common elements in the initiated output list. If there's no match, the element is appended to the output list. We join the output list into a string using the ```.join() method```.
 
 #### IV. Workflow
 Input string is converted to a list. An empty output list is initiated. Run a for loop through the input list to compare against elements in the output list, in case of no match append to the output. Use the join method to display a unique string.

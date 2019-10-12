@@ -19,11 +19,15 @@ We took a data set from Kaggle source which shows Air BnB rental data. We tried 
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price_reviews.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_availability.png)
 
-K means clustering is applied with K nearest neighbors of value 3 and silhouette score is recorded. We use the elbow method to observe inertia and K neighbor value of 5 seemed to be the value where the inertia stabilized. After this, we apply feature scaling and PCA on it. K means clustering is applied again on the PCA results and silhouette score is observed again. 
+K means clustering is applied with K nearest neighbors of value 3 and silhouette score is recorded. We use the elbow method to observe inertia and K neighbor value of 5 seemed to be the value where the inertia stabilized. 
+
+![Elbow](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/elbow_curve.png)
+
+After this, we apply feature scaling and PCA on it. K means clustering is applied again on the PCA results and silhouette score is observed again. 
 
 #### IV. Workflow
 
-Dataset is cleaned up first, EDA is performed on it where we handle nulls and drop highly uncorrelated data columns. Heat maps and scatter plots with price data are plotted. K means clustering is applied and silhouette score is recorded. We use the elbow method to observe the optimum value of K. After that feature scaling and PCA are performed on the dataset, we record the silhouette score on the end result as well.
+Dataset is cleaned up first, EDA is performed on it where we handle nulls and drop highly uncorrelated data columns. Heat maps and scatter plots with price data are plotted. K means clustering is applied and silhouette score is recorded. We use the elbow method to observe the optimum value of K. After that feature scaling and PCA are performed on the dataset, we record the silhouette score on the end result as well. 
 
 #### V. Datasets (if applicable)
 [AirBnB dataset from Kaggle](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data)
@@ -32,22 +36,16 @@ Dataset is cleaned up first, EDA is performed on it where we handle nulls and dr
 Input dataset
 
 #### VII. Evaluation & Discussion
-I think we could have picked another dataset like the IRIS database where we observed the data to have more pattern than this data. We didn't see much improvement in the silhouette score as we observed that there is not much correlation with price variable for other data columns.
+I think we could have picked another dataset like the IRIS database where we observed the data to have more pattern than this data. We saw a slight improvement in the silhouette score as we observed that there is not much correlation with price variable for other data columns. Here are the scatter plots for availability_365 days variable after applying the KMeans clustering with and without PCA analysis. In the 2nd chart, a K=5 was picked.
+
+![KMeans](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/KMeans_with_K3.PNG)
+![KMeans](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/KMeans_with_K5PCA.PNG)
 
 #### VIII. Conclusion
-An airline reservation system is designed and tested by passing passenger details and booking a ticket.
+A dataset (Air BnB rental) is picked from Kaggle, EDA is applied to it. KMeans clustering is applied to AirBnB rental data for different neighborhoods in New York. A better value for K is obtained by running the elbow method. Feature scaling and PCA are applied and compared to the original KMeans results.
 
-Here's the screenshot of the execution.
+Here're the screenshot of the execution.
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6a%20execution.PNG)
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6b%20execution.PNG)
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6c%20execution.PNG)
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6d%20execution.PNG)
-
-![Elbow](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/elbow_curve.png)
-I. Introduction
-II. Objectives
-III. Approaches/Methods
-IV. WorkflowV. Datasets (if applicable)
-VI. Parameters
-VII. Evaluation & Discussion
-VIII. Conclusion

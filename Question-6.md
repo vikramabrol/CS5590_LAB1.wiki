@@ -36,7 +36,7 @@ Dataset is cleaned up first, EDA is performed on it where we handle nulls and dr
 Input dataset
 
 #### VII. Evaluation & Discussion
-I think we could have picked another dataset like the IRIS database where we observed the data to have more pattern than this data. We saw a slight improvement in the silhouette score as we observed that there is not much correlation with price variable for other data columns. Here are the scatter plots for availability_365 days variable after applying the KMeans clustering with and without PCA analysis. In the 2nd chart, a K=5 was picked.
+I think we could have picked another dataset like the IRIS database where we observed the data to have more pattern than this data. We saw a slight improvement in the silhouette score as we observed that there is not much correlation with price variable for other data columns. We got silhouette score of 51 before PCA and 53 after applying PCA. Here are the scatter plots for availability_365 days variable after applying the KMeans clustering with and without PCA analysis. In the 2nd chart, a K=5 was picked.
 
 ![KMeans](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/KMeans_with_K3.png)
 ![KMeans](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/KMeans_with_K5PCA.png)

@@ -41,3 +41,8 @@ An airline reservation system is designed and tested by passing passenger detail
 
 Here's the screenshot of the execution.
 ![Question_3e](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_3/Question_3e%20execution.PNG)
+
+#### IX. References
+Class Notes
+For Cartesian Product
+https://stackoverflow.com/questions/11144513/cartesian-product-of-x-and-y-array-points-into-single-array-of-2d-points

@@ -51,5 +51,5 @@ Here's the screenshot of the execution.
 ![4](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_4/Question_4d%20execution.PNG)
 
 #### IX. References
-
+Class Notes
 [For Web scraping tables](https://www.pluralsight.com/guides/web-scraping-with-beautiful-soup)

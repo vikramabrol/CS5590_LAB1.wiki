@@ -18,26 +18,21 @@ We took a data set from Kaggle source which shows Air BnB rental data. We tried 
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_minimum_nights.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price_reviews.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_availability.png)
+
+K means clustering is applied with K nearest neighbors of value 3 and silhouette score is recorded. We use the elbow method to observe inertia and K neighbor value of 5 seemed to be the value where the inertia stabilized. After this, we apply feature scaling and PCA on it. K means clustering is applied again on the PCA results and silhouette score is observed again. 
+
 #### IV. Workflow
-An airline flight class is built with parameters as airline_number, origin, destination and date of travel. 
-![Question_3a](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_3/Question_3a%20execution.PNG)
 
-Another class with ticket and seat details is defined, here we ask for user input on number of seats on the plane. The default constructor takes inputs ticket_class and ticket_type. Ticket type tells us whether a passenger is an employee or not, ticket_class tells us what class is a passenger trying to book the ticket for, for example Business Class. An employee gets discounted tickets, ticket prices are calculated using method calculate_price and seats are assigned using method assign_seat.
-![Question_3b](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_3/Question_3b%20execution.PNG)
-![Question_3c](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_3/Question_3c%20execution.PNG)
-
-Finally, the parent class passenger is built that takes airline and ticket classes as children using multiple inheritance. We declare the child classes construct and also pass passenger details to the passenger class such as last_name, first_name. A dictionary is built with all the passenger details such as name, assigned_seat, ticket_price and this information is printed when the passenger class is called and also number of remaining seats on the plane is printed.
-![Question_3d](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_3/Question_3d%20execution.PNG)
+Dataset is cleaned up first, EDA is performed on it where we handle nulls and drop highly uncorrelated data columns. Heat maps and scatter plots with price data are plotted. K means clustering is applied and silhouette score is recorded. We use the elbow method to observe the optimum value of K. After that feature scaling and PCA are performed on the dataset, we record the silhouette score on the end result as well.
 
 #### V. Datasets (if applicable)
-NA
+[AirBnB dataset from Kaggle](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data)
 
 #### VI. Parameters
-Number of seats are input on the plane.
-[Source Code for Airline Reservation](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Source%20code/Question_3.py)
+Input dataset
 
 #### VII. Evaluation & Discussion
-This is still a work in progress in our opinion, we could add features such as airline name, also add a constraint to check on dates of travel so that number of seats gets reset depending on the date. Other features such as airline miles club member could be added. This is a rudimentary attempt at coming up with an airline reservation system. The program works well to assign a reservation as long as user enters same date and airline numbers as we are not checking to see if they entered the right information.
+I think we could have picked another dataset like the IRIS database where we observed the data to have more pattern than this data. We didn't see much improvement in the silhouette score as we observed that there is not much correlation with price variable for other data columns.
 
 #### VIII. Conclusion
 An airline reservation system is designed and tested by passing passenger details and booking a ticket.

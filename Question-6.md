@@ -49,3 +49,7 @@ Here're the screenshot of the execution.
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6b%20execution.PNG)
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6c%20execution.PNG)
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6d%20execution.PNG)
+
+#### IX. References
+
+Class Notes

@@ -2,9 +2,6 @@
 
 ## Question 8
 
-![skewness](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/question_8_skewness.png)
-![heatmap](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/question_8_heatmap.png)
-
 
 #### I. Introduction
 
@@ -16,11 +13,14 @@ Is to find out multiple regression model for the airfares. It use to predict the
 
 #### III. Approaches/Methods
 
-First, will clean the dataset to reduce the number of errors. Airfares are usually depends on Then with the dataset, we are running multiple regression model and look at the coefficient of independent variables. There is 10 columns with 1000 rows of data. We will provide details below.
+First, will clean the dataset to reduce the number of errors and look for the correlation of the dependent variable (average airfares) and independent variable. Airfares are usually depends on Then with the dataset, we are running multiple regression model and look at the coefficient of independent variables. There is 10 columns with 1000 rows of data. We will provide details below.
 
 #### IV. Workflow
 
-First, the dataset is read into python. Then perform descriptive stats on the data by choosing average airfare as our dependent variable. The output is showed in the screenshot. Then, we only choose the numeric variables to continue the data arrangement. We try to check the correlation of the variables to make sure there is no high collinearity. Meanwhile, we also check on the null number, and drop the null if there is any. After all the data is clean, then perform the train-test data split on data set to train the model with the train data and test the model on the test data. We will show the R-square and RMSE score at the result. In addition, we also show the coefficient of of the model. 
+First, the dataset is read into python. Then perform descriptive stats on the data by choosing average airfare as our dependent variable. The output is showed in the screenshot. Then, we only choose the numeric variables to continue the data arrangement. We try to check the correlation of the variables to make sure there is no high collinearity. Meanwhile, we also check on the null number, and drop the null if there is any. We drop 2 variables, which are market share from high end airline and market share of low cost airline. After all the data is clean, then perform the train-test data split on data set to train the model with the train data and test the model on the test data. We will show the R-square and RMSE score at the result. In addition, we also show the coefficient of of the model. 
+
+![skewness](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/question_8_skewness.png)
+![heatmap](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/question_8_heatmap.png)
 
 #### V. Datasets (if applicable)
 
@@ -70,13 +70,15 @@ plt.show()
 
 
 #### VII. Evaluation & Discussion
-The output has show the 
+The output has show the comparison between before EDA and after EDA, which we drop 2 least correlated variables in numerical features. 
 
-R-square:0.97667156232052180
+R-square:0.9097327327564151
 
-RMSE: 84.19786212792114
+RMSE: 0.012258271895175218
 
 Coefficient:[ 0.00303024 -0.00076379  0.07859248  0.71687111 -0.05945111  0.2122003 ]
+
+The result has showed after EDA has provide a better fit model. 
 
 ![Question_8](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/Slide1.PNG)
 ![Question_8](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/Slide2.PNG)

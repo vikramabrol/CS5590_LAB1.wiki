@@ -84,5 +84,6 @@ The result has showed after EDA has provide a better fit model.
 ![Question_8](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/Slide2.PNG)
 ![reg model](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_8/question_8_reg.model.png)
 
-VIII. Conclusion
+#### VIII. Conclusion
+
 This model is strong fit model with the variables. R-square show a high value, which explain this is a great model fit. On the other hand, RMSE show a high value, which explain it might not be a great fit for the model. Hence, this study should be further research to find out the variable would potentially get a better significant level. 

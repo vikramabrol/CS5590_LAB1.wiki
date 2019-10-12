@@ -33,3 +33,7 @@ The text file is analyzed for words and sentences. 10 most common trigrams are o
 ![7a](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_7/Question_7a%20execution.PNG)
 ![7b](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_7/Question_7b%20execution.PNG)
 ![7c](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_7/Question_7c%20execution.PNG)
+
+#### IX. References
+
+Class Notes

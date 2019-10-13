@@ -13,7 +13,9 @@ This program aims to collect a dataset, perform data analysis on it, cleans up n
 #### III. Approaches/Methods
 We took a data set from Kaggle source which shows Air BnB rental data. We tried to do an analysis of rental pricing data compared to different features. First we found correlation of price with other features. The data was found to not have so much correlation with other features but we picked the top features to analyse. Scatter plots of different variables such as minimum nights stay, reviews and availability were plotted. Here are the code snippet and screenshots.
 
-```numeric_features = dataset.select_dtypes(include=[np.number])
+```
+#
+numeric_features = dataset.select_dtypes(include=[np.number])
 corr = numeric_features.corr()
 print(corr['price'].sort_values(ascending=False)[:10], '\n')
 
@@ -34,17 +36,20 @@ sns.FacetGrid(dataset, hue="neighbourhood_group", height=4).map(plt.scatter, "mi
 sns.FacetGrid(dataset, hue="neighbourhood_group", height=4).map(plt.scatter, "reviews_per_month","price").add_legend()
 sns.FacetGrid(dataset, hue="neighbourhood_group", height=4).map(plt.scatter, "availability_365", "price").add_legend()
 sns.FacetGrid(dataset, hue="neighbourhood_group", height=4).map(plt.scatter, "calculated_host_listings_count","price").add_legend()
-plt.show()```
+plt.show()
+
 
 ![HM](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6hm.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price_listings.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_minimum_nights.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price_reviews.png)
-![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_availability.png)```
+![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_availability.png)
+```
 
 K means clustering is applied with K nearest neighbors of value 3 and silhouette score is recorded. We use the elbow method to observe inertia and K neighbor value of 5 seemed to be the value where the inertia stabilized. 
 
-```##elbow method to know the number of clusters
+```
+##elbow method to know the number of clusters
 for i in range(1,10):
     kmeans= KMeans(n_clusters=i,init='k-means++', max_iter=500,random_state=0)
     kmeans.fit(x)
@@ -54,7 +59,8 @@ plt.title('the elbow method')
 plt.xlabel('Number of Clusters')
 plt.ylabel('Wcss')
 plt.show()
-# We found k = 5 to be the best```
+# We found k = 5 to be the best
+```
 
 ![Elbow](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/elbow_curve.png)
 

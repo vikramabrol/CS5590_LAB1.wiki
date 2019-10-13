@@ -122,7 +122,7 @@ I think we could have picked another dataset like the IRIS database where we obs
 
 A dataset (Air BnB rental) is picked from Kaggle, EDA is applied to it. KMeans clustering is applied to AirBnB rental data for different neighborhoods in New York. A better value for K is obtained by running the elbow method. Feature scaling and PCA are applied and compared to the original KMeans results.
 
-Here're the screenshot of the execution.
+Here're the screenshots of the execution.
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6a%20execution.PNG)
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6b%20execution.PNG)
 ![6](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6c%20execution.PNG)

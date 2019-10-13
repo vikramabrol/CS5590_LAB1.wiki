@@ -11,6 +11,11 @@ In this program, we apply the concepts of unsupervised learning on a dataset. K-
 This program aims to collect a dataset, perform data analysis on it, cleans up nulls and then find correlated features, extracts those features and divides it into a number of clusters. The number of clusters is obtained by running the elbow method. Price data is analyzed using scatter plots and heat maps. Dimensionality is reduced by getting rid of uncorrelated columns and also dropping nulls. Feature scaling is done to normalize the data and then PCA analysis is performed on the scaled data. Silhoutte score is calculated both pre and post PCA analysis.
 
 #### III. Approaches/Methods
+
+Dataset is cleaned up first, EDA is performed on it where we handle nulls and drop highly uncorrelated data columns. Heat maps and scatter plots with price data are plotted. K means clustering is applied and silhouette score is recorded. We use the elbow method to observe the optimum value of K. After that feature scaling and PCA are performed on the dataset, we record the silhouette score on the end result as well. 
+
+#### IV. Workflow
+
 We took a data set from Kaggle source which shows Air BnB rental data. We tried to do an analysis of rental pricing data compared to different features. First we found correlation of price with other features. The data was found to not have so much correlation with other features but we picked the top features to analyse. Scatter plots of different variables such as minimum nights stay, reviews and availability were plotted. Here are the code snippet and screenshots.
 
 ```
@@ -64,11 +69,41 @@ plt.show()
 
 ![Elbow](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/elbow_curve.png)
 
-After this, we apply feature scaling and PCA on it. K means clustering is applied again on the PCA results and silhouette score is observed again. 
+After this, we apply feature scaling and PCA on it. K means clustering is applied again on the PCA results and silhouette score is observed again. Silhoutte score was observed to be 51% before PCA is applied and 53% after PCA is applied.
 
-#### IV. Workflow
+```
+nclusters = 3  # this is the k in kmeans
+km = KMeans(n_clusters=nclusters)
+km.fit(x)
+y_cluster_kmeans = km.predict(x)
 
-Dataset is cleaned up first, EDA is performed on it where we handle nulls and drop highly uncorrelated data columns. Heat maps and scatter plots with price data are plotted. K means clustering is applied and silhouette score is recorded. We use the elbow method to observe the optimum value of K. After that feature scaling and PCA are performed on the dataset, we record the silhouette score on the end result as well. 
+from sklearn import metrics
+score = metrics.silhouette_score(x, y_cluster_kmeans)
+print("\n Silhoutte Score after applying KMeans")
+print(score)
+
+# Feature scaling
+from sklearn import preprocessing
+scaler = preprocessing.StandardScaler()
+scaler.fit(x)
+X_scaler = scaler.transform(x)
+X_scaled = pd.DataFrame(X_scaler, columns=x.columns)
+
+#Apply PCA
+from sklearn.decomposition import PCA
+# Make an instance of the Model
+pca= PCA(2)
+X_pca= pca.fit_transform(X_scaler)
+
+#Apply kmeans algorithm on the PCA result and report your observation if the score improved or not?
+km_p = KMeans(n_clusters=5)
+km_p.fit(X_pca)
+y_cluster_kmeansp= km_p.predict(X_pca)
+
+score_p = metrics.silhouette_score(X_pca, y_cluster_kmeansp)
+print("\n Silhoutte Score after applying KMeans on PCA result dataset")
+print(score_p)
+```
 
 #### V. Datasets (if applicable)
 [AirBnB dataset from Kaggle](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data)
@@ -77,12 +112,14 @@ Dataset is cleaned up first, EDA is performed on it where we handle nulls and dr
 Input dataset
 
 #### VII. Evaluation & Discussion
+
 I think we could have picked another dataset like the IRIS database where we observed the data to have more pattern than this data. We saw a slight improvement in the silhouette score as we observed that there is not much correlation with price variable for other data columns. We got silhouette score of 51 before PCA and 53 after applying PCA. Here are the scatter plots for availability_365 days variable after applying the KMeans clustering with and without PCA analysis. In the 2nd chart, a K=5 was picked.
 
 ![KMeans](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/KMeans_with_K3.png)
 ![KMeans](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/KMeans_with_K5PCA.png)
 
 #### VIII. Conclusion
+
 A dataset (Air BnB rental) is picked from Kaggle, EDA is applied to it. KMeans clustering is applied to AirBnB rental data for different neighborhoods in New York. A better value for K is obtained by running the elbow method. Feature scaling and PCA are applied and compared to the original KMeans results.
 
 Here're the screenshot of the execution.

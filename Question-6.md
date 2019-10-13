@@ -11,7 +11,29 @@ In this program, we apply the concepts of unsupervised learning on a dataset. K-
 This program aims to collect a dataset, perform data analysis on it, cleans up nulls and then find correlated features, extracts those features and divides it into a number of clusters. The number of clusters is obtained by running the elbow method. Price data is analyzed using scatter plots and heat maps. Dimensionality is reduced by getting rid of uncorrelated columns and also dropping nulls. Feature scaling is done to normalize the data and then PCA analysis is performed on the scaled data. Silhoutte score is calculated both pre and post PCA analysis.
 
 #### III. Approaches/Methods
-We took a data set from Kaggle source which shows Air BnB rental data. We tried to do an analysis of rental pricing data compared to different features. First we found correlation of price with other features. The data was found to not have so much correlation with other features but we picked the top features to analyse. Scatter plots of different variables such as minimum nights stay, reviews and availability were plotted. Here are the screenshots.
+We took a data set from Kaggle source which shows Air BnB rental data. We tried to do an analysis of rental pricing data compared to different features. First we found correlation of price with other features. The data was found to not have so much correlation with other features but we picked the top features to analyse. Scatter plots of different variables such as minimum nights stay, reviews and availability were plotted. Here are the code snippet and screenshots.
+```numeric_features = dataset.select_dtypes(include=[np.number])
+corr = numeric_features.corr()
+print(corr['price'].sort_values(ascending=False)[:10], '\n')
+
+# Feature selection and extraction, dimension reduction
+# drop uncorrelated data (-ve correlations)
+data = data.drop(['longitude', 'host_id', 'id'], axis=1)
+
+#Setup x values off of dataset
+x = data.select_dtypes(include=[np.number])
+print(x.shape)
+
+sns.heatmap(corr,
+        xticklabels=corr.columns,
+        yticklabels=corr.columns)
+plt.show()
+
+sns.FacetGrid(dataset, hue="neighbourhood_group", height=4).map(plt.scatter, "minimum_nights","price").add_legend()
+sns.FacetGrid(dataset, hue="neighbourhood_group", height=4).map(plt.scatter, "reviews_per_month","price").add_legend()
+sns.FacetGrid(dataset, hue="neighbourhood_group", height=4).map(plt.scatter, "availability_365", "price").add_legend()
+sns.FacetGrid(dataset, hue="neighbourhood_group", height=4).map(plt.scatter, "calculated_host_listings_count","price").add_legend()
+plt.show()```
 
 ![HM](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Question_6hm.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price_listings.png)

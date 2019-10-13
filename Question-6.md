@@ -4,7 +4,7 @@
 
 #### I. Introduction
 
-In this program, we apply the concepts of unsupervised learning on a dataset. K-Means clustering is used on the dataset to cluster data into similar groups. We chose the [AirBnB dataset from Kaggle](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data) for this purpose. We look at the prices of AirBnB rentals in different neighborhoods of New York by different criteria such as reviews, minimum nights stay, availability etc. Silhouette score is calculated after applying K-Means, PCA scaling is done on the data and then silhouette score is compared to the pre-PCA score. Here we try to cluster similarly priced AirBnB rentals together based on different parameters such as number of reviews, availability and location.
+In this program, we apply the concepts of unsupervised learning on a dataset. K-Means clustering of scikit (sklearn) library is used on the dataset to cluster data into similar groups. We chose the [AirBnB dataset from Kaggle](https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data) for this purpose. We look at the prices of AirBnB rentals in different neighborhoods of New York by different criteria such as reviews, minimum nights stay, availability etc. Silhouette score is calculated after applying K-Means, PCA scaling is done on the data and then silhouette score is compared to the pre-PCA score. Here we try to cluster similarly priced AirBnB rentals together based on different parameters such as number of reviews, availability and location.
 
 #### II. Objectives
 
@@ -42,6 +42,18 @@ plt.show()```
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_availability.png)
 
 K means clustering is applied with K nearest neighbors of value 3 and silhouette score is recorded. We use the elbow method to observe inertia and K neighbor value of 5 seemed to be the value where the inertia stabilized. 
+
+```##elbow method to know the number of clusters
+for i in range(1,10):
+    kmeans= KMeans(n_clusters=i,init='k-means++', max_iter=500,random_state=0)
+    kmeans.fit(x)
+    wcss.append(kmeans.inertia_)
+plt.plot(range(1,10),wcss, '-o')
+plt.title('the elbow method')
+plt.xlabel('Number of Clusters')
+plt.ylabel('Wcss')
+plt.show()
+# We found k = 5 to be the best```
 
 ![Elbow](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/elbow_curve.png)
 

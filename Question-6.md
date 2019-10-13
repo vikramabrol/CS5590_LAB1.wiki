@@ -12,6 +12,7 @@ This program aims to collect a dataset, perform data analysis on it, cleans up n
 
 #### III. Approaches/Methods
 We took a data set from Kaggle source which shows Air BnB rental data. We tried to do an analysis of rental pricing data compared to different features. First we found correlation of price with other features. The data was found to not have so much correlation with other features but we picked the top features to analyse. Scatter plots of different variables such as minimum nights stay, reviews and availability were plotted. Here are the code snippet and screenshots.
+
 ```numeric_features = dataset.select_dtypes(include=[np.number])
 corr = numeric_features.corr()
 print(corr['price'].sort_values(ascending=False)[:10], '\n')
@@ -39,7 +40,7 @@ plt.show()```
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price_listings.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_minimum_nights.png)
 ![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_Price_reviews.png)
-![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_availability.png)
+![Scatter](https://github.com/vikramabrol/CS5590_LAB1/blob/master/Screenshots/Question_6/Scatter_Plot_availability.png)```
 
 K means clustering is applied with K nearest neighbors of value 3 and silhouette score is recorded. We use the elbow method to observe inertia and K neighbor value of 5 seemed to be the value where the inertia stabilized. 
 
